@@ -1,0 +1,535 @@
+{
+"jobs": {
+"sample-j1": {
+"owner": "sample-c1",
+"trade": "Plumber",
+"title": "Replace combi boiler in a 3-bed semi",
+"area": "Headingley, LS6",
+"budget": [
+1800,
+2600
+],
+"at": 1795719357846,
+"ends": 1796507757846,
+"status": "open",
+"bundle": 0,
+"award": null,
+"ms": null,
+"funded": false,
+"vars": [],
+"review": null,
+"desc": "Old Worcester boiler is about 15 years old and losing pressure. Looking for a like-for-like combi swap in the kitchen cupboard, with a system flush and a smart thermostat if possible. Gas Safe registered engineers only.",
+"sample": true
+},
+"sample-j2": {
+"owner": "sample-c2",
+"trade": "Electrician",
+"title": "Install a 7kW EV charger on the driveway",
+"area": "Roundhay, LS8",
+"budget": [
+900,
+1300
+],
+"at": 1795708557846,
+"ends": 1796594157846,
+"status": "open",
+"bundle": 0,
+"award": null,
+"ms": null,
+"funded": false,
+"vars": [],
+"review": null,
+"desc": "Consumer unit is in the garage, about 6 m from where the charger will go. Car is an MG4. Would like a tethered charger.",
+"sample": true
+},
+"sample-j3": {
+"owner": "sample-c3",
+"trade": "Roofer",
+"title": "Gutter clear and repair: Street Bundle, 4 homes",
+"area": "Alwoodley, LS17",
+"budget": [
+360,
+520
+],
+"at": 1795658157846,
+"ends": 1796766957846,
+"status": "open",
+"bundle": 4,
+"award": null,
+"ms": null,
+"funded": false,
+"vars": [],
+"review": null,
+"desc": "Four neighbours on Elm Road want gutters cleared, downpipes checked and two leaking joints resealed. All semi-detached, two storeys. One visit, four houses.",
+"sample": true
+},
+"sample-j4": {
+"owner": "sample-c4",
+"trade": "Painter & decorator",
+"title": "Repaint hallway, stairs and landing",
+"area": "Armley, LS12",
+"budget": [
+600,
+950
+],
+"at": 1795697757846,
+"ends": 1796680557846,
+"status": "open",
+"bundle": 0,
+"award": null,
+"ms": null,
+"funded": false,
+"vars": [],
+"review": null,
+"desc": "Walls, ceiling, skirting and banisters. Some filling needed where a dado rail was removed. Paint can be supplied.",
+"sample": true
+},
+"sample-j5": {
+"owner": "sample-c5",
+"trade": "Handyman",
+"title": "Hang 3 internal doors and fit new handles",
+"area": "Chapel Allerton, LS7",
+"budget": [
+180,
+300
+],
+"at": 1795722957846,
+"ends": 1796853357846,
+"status": "open",
+"bundle": 0,
+"award": null,
+"ms": null,
+"funded": false,
+"vars": [],
+"review": null,
+"desc": "Oak-effect doors already bought. Frames are standard size. Handles and hinges supplied.",
+"sample": true
+},
+"sample-j6": {
+"owner": "sample-c6",
+"trade": "Electrician",
+"title": "Full rewire of a 2-bed terrace",
+"area": "Burley, LS4",
+"budget": [
+3500,
+5200
+],
+"at": 1795629357846,
+"ends": 1796421357846,
+"status": "open",
+"bundle": 0,
+"award": null,
+"ms": null,
+"funded": false,
+"vars": [],
+"review": null,
+"desc": "Victorian terrace, empty while it is renovated. Needs a new consumer unit, sockets in every room and an EICR at the end.",
+"sample": true
+}
+},
+"bids": {
+"sample-j1__sample-t1": {
+"job": "sample-j1",
+"t": "sample-t1",
+"price": 2240,
+"start": "Next week",
+"msg": "Gas Safe registered. Price includes a Vaillant ecoTEC, magnetic filter, power flush and a 10-year warranty.",
+"at": 1795722957846,
+"edited": false,
+"sample": true
+},
+"sample-j1__sample-t7": {
+"job": "sample-j1",
+"t": "sample-t7",
+"price": 1990,
+"start": "In 2 weeks",
+"msg": "Like-for-like Ideal combi, flush included. Smart thermostat is £120 extra.",
+"at": 1795726557846,
+"edited": false,
+"sample": true
+},
+"sample-j1__sample-t6": {
+"job": "sample-j1",
+"t": "sample-t6",
+"price": 1150,
+"start": "Tomorrow",
+"msg": "Can do it cheap, cash or bank transfer.",
+"at": 1795730157846,
+"edited": false,
+"sample": true
+},
+"sample-j2__sample-t2": {
+"job": "sample-j2",
+"t": "sample-t2",
+"price": 1050,
+"start": "This week",
+"msg": "OZEV-approved installer. Ohme ePod, all cabling and certification included.",
+"at": 1795712157846,
+"edited": false,
+"sample": true
+},
+"sample-j2__sample-t9": {
+"job": "sample-j2",
+"t": "sample-t9",
+"price": 1180,
+"start": "Next week",
+"msg": "Zappi charger with solar-ready setup.",
+"at": 1795715757846,
+"edited": false,
+"sample": true
+},
+"sample-j3__sample-t8": {
+"job": "sample-j3",
+"t": "sample-t8",
+"price": 410,
+"start": "Saturday",
+"msg": "Cherry picker for the day, all four homes in one visit, photos before and after.",
+"at": 1795661757846,
+"edited": false,
+"sample": true
+},
+"sample-j3__sample-t3": {
+"job": "sample-j3",
+"t": "sample-t3",
+"price": 440,
+"start": "Next week",
+"msg": "Full clear and reseal, with a written check on each roof.",
+"at": 1795665357846,
+"edited": false,
+"sample": true
+},
+"sample-j3__sample-t5": {
+"job": "sample-j3",
+"t": "sample-t5",
+"price": 380,
+"start": "Friday",
+"msg": "Gutters and downpipes, ladders only.",
+"at": 1795668957846,
+"edited": false,
+"sample": true
+},
+"sample-j4__sample-t4": {
+"job": "sample-j4",
+"t": "sample-t4",
+"price": 780,
+"start": "In 2 weeks",
+"msg": "Two coats throughout, filling and sanding, dust sheets and full clean-up.",
+"at": 1795701357846,
+"edited": false,
+"sample": true
+},
+"sample-j4__sample-t5": {
+"job": "sample-j4",
+"t": "sample-t5",
+"price": 690,
+"start": "Next week",
+"msg": "Can do it over 3 days.",
+"at": 1795704957846,
+"edited": false,
+"sample": true
+},
+"sample-j5__sample-t5": {
+"job": "sample-j5",
+"t": "sample-t5",
+"price": 240,
+"start": "Thursday",
+"msg": "Trim, hang and fit handles, all done in a day.",
+"at": 1795726557846,
+"edited": false,
+"sample": true
+},
+"sample-j5__sample-t6": {
+"job": "sample-j5",
+"t": "sample-t6",
+"price": 150,
+"start": "Today",
+"msg": "Quick job.",
+"at": 1795730157846,
+"edited": false,
+"sample": true
+},
+"sample-j6__sample-t2": {
+"job": "sample-j6",
+"t": "sample-t2",
+"price": 4400,
+"start": "January",
+"msg": "NICEIC registered. First and second fix, new board and EICR certificate.",
+"at": 1795632957846,
+"edited": false,
+"sample": true
+}
+},
+"trades": {
+"sample-t1": {
+"name": "Harbour Plumbing & Heating",
+"trades": [
+"Plumber"
+],
+"areas": [
+"LS6",
+"LS7",
+"LS8",
+"LS12",
+"LS17"
+],
+"radius": 10,
+"resp": 1,
+"ver": 3,
+"badges": {
+"id": true,
+"ins": true,
+"gas": true
+},
+"insCover": 5,
+"plan": "pro",
+"founding": true,
+"feeFreeUntil": 0,
+"joined": 1785362157846,
+"active": true,
+"baseRating": 4.9,
+"baseReviews": 132,
+"sample": true
+},
+"sample-t2": {
+"name": "K. Osei Electrical",
+"trades": [
+"Electrician"
+],
+"areas": [
+"LS6",
+"LS7",
+"LS8",
+"LS12",
+"LS17"
+],
+"radius": 10,
+"resp": 2,
+"ver": 3,
+"badges": {
+"id": true,
+"ins": true,
+"elec": "NICEIC"
+},
+"insCover": 2,
+"plan": "pro",
+"founding": true,
+"feeFreeUntil": 0,
+"joined": 1785362157846,
+"active": true,
+"baseRating": 4.8,
+"baseReviews": 87,
+"sample": true
+},
+"sample-t3": {
+"name": "Northline Roofing",
+"trades": [
+"Roofer"
+],
+"areas": [
+"LS6",
+"LS7",
+"LS8",
+"LS12",
+"LS17"
+],
+"radius": 10,
+"resp": 5,
+"ver": 2,
+"badges": {
+"id": true,
+"ins": true
+},
+"insCover": 2,
+"plan": "pro",
+"founding": true,
+"feeFreeUntil": 0,
+"joined": 1785362157846,
+"active": true,
+"baseRating": 4.6,
+"baseReviews": 54,
+"sample": true
+},
+"sample-t4": {
+"name": "Brightwall Decorators",
+"trades": [
+"Painter & decorator"
+],
+"areas": [
+"LS6",
+"LS7",
+"LS8",
+"LS12",
+"LS17"
+],
+"radius": 10,
+"resp": 3,
+"ver": 2,
+"badges": {
+"id": true,
+"ins": true
+},
+"insCover": 1,
+"plan": "pro",
+"founding": true,
+"feeFreeUntil": 0,
+"joined": 1785362157846,
+"active": true,
+"baseRating": 4.7,
+"baseReviews": 61,
+"sample": true
+},
+"sample-t5": {
+"name": "Fix-It Fran",
+"trades": [
+"Handyman"
+],
+"areas": [
+"LS6",
+"LS7",
+"LS8",
+"LS12",
+"LS17"
+],
+"radius": 10,
+"resp": 1,
+"ver": 3,
+"badges": {
+"id": true,
+"ins": true,
+"ch": true
+},
+"insCover": 2,
+"plan": "pro",
+"founding": true,
+"feeFreeUntil": 0,
+"joined": 1785362157846,
+"active": true,
+"baseRating": 4.9,
+"baseReviews": 203,
+"sample": true
+},
+"sample-t6": {
+"name": "QuickFix Lads",
+"trades": [
+"Handyman"
+],
+"areas": [
+"LS6",
+"LS7",
+"LS8",
+"LS12",
+"LS17"
+],
+"radius": 10,
+"resp": 9,
+"ver": 1,
+"badges": {
+"id": true
+},
+"insCover": 0,
+"plan": "pro",
+"founding": false,
+"feeFreeUntil": 0,
+"joined": 1785362157846,
+"active": true,
+"baseRating": 3.9,
+"baseReviews": 12,
+"sample": true
+},
+"sample-t7": {
+"name": "Meadow Gas Services",
+"trades": [
+"Plumber"
+],
+"areas": [
+"LS6",
+"LS7",
+"LS8",
+"LS12",
+"LS17"
+],
+"radius": 10,
+"resp": 4,
+"ver": 3,
+"badges": {
+"id": true,
+"ins": true,
+"gas": true
+},
+"insCover": 2,
+"plan": "pro",
+"founding": true,
+"feeFreeUntil": 0,
+"joined": 1785362157846,
+"active": true,
+"baseRating": 4.5,
+"baseReviews": 40,
+"sample": true
+},
+"sample-t8": {
+"name": "Stack & Slate Roofing",
+"trades": [
+"Roofer"
+],
+"areas": [
+"LS6",
+"LS7",
+"LS8",
+"LS12",
+"LS17"
+],
+"radius": 10,
+"resp": 2,
+"ver": 3,
+"badges": {
+"id": true,
+"ins": true,
+"ch": true
+},
+"insCover": 5,
+"plan": "pro",
+"founding": true,
+"feeFreeUntil": 0,
+"joined": 1785362157846,
+"active": true,
+"baseRating": 4.8,
+"baseReviews": 96,
+"sample": true
+},
+"sample-t9": {
+"name": "Voltline Electrical",
+"trades": [
+"Electrician"
+],
+"areas": [
+"LS6",
+"LS7",
+"LS8",
+"LS12",
+"LS17"
+],
+"radius": 10,
+"resp": 6,
+"ver": 2,
+"badges": {
+"id": true,
+"ins": true
+},
+"insCover": 1,
+"plan": "pro",
+"founding": true,
+"feeFreeUntil": 0,
+"joined": 1785362157846,
+"active": true,
+"baseRating": 4.4,
+"baseReviews": 29,
+"sample": true
+}
+},
+"msgs": {},
+"meta": {
+"config": {
+"town": "Leeds"
+}
+}
+}
